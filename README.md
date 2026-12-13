@@ -45,6 +45,8 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Business and landing pages
 
+- [Bramblecut](https://github.com/dreamr-design/farm-csa-sveltekit) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/coffee-roaster-sveltekit) - A specialty coffee roaster.
 - [Shadcn/Svelte Landing Page](https://github.com/Zxce3/shadcn-sveltekit-landing-page) - One-page product site with pricing, team, testimonials and FAQ sections, exported as static.
 
 ## Documentation

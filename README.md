@@ -47,6 +47,7 @@ A template gives you a finished website to start from: pick one, put in your own
 
 - [Bramblecut](https://github.com/dreamr-design/bramblecut-sveltekit) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
 - [Brasswick](https://github.com/dreamr-design/brasswick-sveltekit) - A specialty coffee roaster.
+- [Merrow](https://github.com/dreamr-design/merrow-sveltekit) - A luxury real estate brokerage: listings, services, fees.
 - [Shadcn/Svelte Landing Page](https://github.com/Zxce3/shadcn-sveltekit-landing-page) - One-page product site with pricing, team, testimonials and FAQ sections, exported as static.
 
 ## Documentation
@@ -59,6 +60,8 @@ A template gives you a finished website to start from: pick one, put in your own
 
 ## Shops
 
+- [Anther](https://github.com/dreamr-design/anther-sveltekit) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-sveltekit) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 - [SvelteKit Medusa Starter](https://github.com/pevey/sveltekit-medusa-starter) - Small storefront for a Medusa backend, with search, accounts, a cart drawer and Stripe checkout.
 
 <!-- awesome:footer -->
